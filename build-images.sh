@@ -43,7 +43,7 @@ buildah config --entrypoint=/ \
     --label="org.nethserver.tcp-ports-demand=1" \
     --label="org.nethserver.rootfull=0" \
 	--label="org.nethserver.min-core=3.20.1" \
-    --label="org.nethserver.images=docker.io/library/postgres:15.20-alpine docker.io/guacamole/guacamole:1.6.0 docker.io/guacamole/guacd:1.6.0" \
+    --label="org.nethserver.images=docker.io/library/postgres:15.20-alpine docker.io/guacamole/guacamole:latest@sha256:3d468a50cf1177df007d92ef213fb18101b999bad0968e24d8e3870562f642d4 docker.io/guacamole/guacd:1.6.0" \
     "${container}"
 
 # Commit the image
